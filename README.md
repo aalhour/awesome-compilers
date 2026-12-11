@@ -396,6 +396,7 @@ A curated list of awesome resources, learning materials, tools, frameworks, plat
   * [PEG](https://github.com/kevinmehall/rust-peg) - PEG Parser Generator.
   * [Pest](https://github.com/pest-parser/pest) - PEG Parser Generator.
   * [RLS](https://github.com/rust-lang-nursery/rls) - The Rust Language Server implementation (aka RLS).
+  * [Rust Intelligence](https://github.com/alex09x/rust-intelligence) - Rust language server that answers from rustc's own analysis, read from an on-disk index.
 
 ## Compilers and Interpreters
 
