@@ -408,6 +408,7 @@ _This section aims at listing code projects of Compilers, Interpreters, Translat
   * [ChezScheme's Compiler](https://github.com/cisco/ChezScheme) - ChezScheme Language Compiler.
   * [ELENA Compiler](https://github.com/ELENA-LANG/elena-lang) - Elena programming language.
   * [Eta' Compiler](https://github.com/typelead/eta) - JVM-based Compiler for the Eta Programming Language.
+  * [Faber's Compiler](https://github.com/faberlang/faber) - Open-core compiler for the Faber programming language, written in Rust, that compiles one source to native code through Cranelift, to other languages, and to GPU kernels for Metal, PTX and AMD.
   * [Frege's Compiler](https://github.com/Frege/frege) - JVM-based Compiler for the Frege Programming Language.
   * [Gluon's Compiler](https://github.com/gluon-lang/gluon) - Embedded Language Compiler written in Rust.
   * [HHVM](https://github.com/facebook/hhvm) - Virtual Machine for running programs written in Hack and PHP.
