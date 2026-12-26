@@ -430,7 +430,8 @@ _This section aims at listing code projects of Compilers, Interpreters, Translat
     + Discussions: [HN](https://news.ycombinator.com/item?id=11411124).
   * [Black](http://www.is.ocha.ac.jp/~asai/Black/) - Scheme interpreter for the Reflective Programming Language "Black", by Kenichi Asai's.
     + Other sources: [GitHub Mirror](https://github.com/readevalprintlove/black).
-  * [C4](https://github.com/rswier/c4) - C Lang in 4 Functions.
+  * [Brakvo](https://github.com/shaseypr/Brakvo) - A secure Spanish/English programming language created in Juncos, Puerto Rico, free to use under a proprietary license. [Website](https://brakvo.pages.dev/landing.html?utm_source=github-awesome).
+ *   [C4](https://github.com/rswier/c4) - C Lang in 4 Functions.
     + Discussions: [HN](https://news.ycombinator.com/item?id=8558822).
   * [CarpVM](https://github.com/tekknolagi/carp) - Experimental VM implementation in C.
   * [Charly](https://github.com/charly-lang/charly) - Interpreter for a dynamically typed language written in Crystal.
