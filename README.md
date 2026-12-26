@@ -425,6 +425,7 @@ _This section aims at listing code projects of Compilers, Interpreters, Translat
   * [Zig's Compiler](https://github.com/zig-lang/zig) - Zig Language Compiler.
 
 ### Educational and Toy Projects
+  * [Aero](https://github.com/SereinCin/aero-lang) - A small functional systems programming language with Python-like syntax, compiling to native code.
   * [Akilang](https://github.com/syegulalp/Akilang) - A compiler for a simple language, built with Python and LLVM
   * [amacc](https://github.com/jserv/amacc) - Small C Compiler generating ELF executable for Arm architecture.
     + Discussions: [HN](https://news.ycombinator.com/item?id=11411124).
