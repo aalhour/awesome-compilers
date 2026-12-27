@@ -44,3 +44,8 @@ This Code of Conduct is adapted from the [Contributor Covenant][homepage], versi
 
 [homepage]: http://contributor-covenant.org
 [version]: http://contributor-covenant.org/version/1/4/
+
+
+## Tools
+
+- [BloodKit](https://github.com/z99wE/BloodKit) - Blood-language to npm toolkit: packages Blood code as WebAssembly with JS/TS bindings, ABI compatibility checks, Vite integration and CI release validation.
