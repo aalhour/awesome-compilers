@@ -403,6 +403,7 @@ _This section aims at listing code projects of Compilers, Interpreters, Translat
 
 ### Serious Projects
 
+  * [AugLang](https://github.com/augmentation-ai/auglang) - Self-compiled typed systems language with explicit effects, Merkle AST caching, direct zero-libc Linux x86-64 ELF, hardened C11 PIE, and 16 KiB AArch64 static ELF codegen.
   * [Babel.js](https://github.com/babel/babel) - Next-generation JavaScript Compiler.
   * [BOLT](https://github.com/facebookincubator/BOLT) - Binary Optimization and Layout Tool.
   * [ChezScheme's Compiler](https://github.com/cisco/ChezScheme) - ChezScheme Language Compiler.
